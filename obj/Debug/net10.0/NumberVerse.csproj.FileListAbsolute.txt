@@ -1,0 +1,14 @@
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\bin\Debug\net10.0\NumberVerse.exe
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\bin\Debug\net10.0\NumberVerse.deps.json
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\bin\Debug\net10.0\NumberVerse.runtimeconfig.json
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\bin\Debug\net10.0\NumberVerse.dll
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\bin\Debug\net10.0\NumberVerse.pdb
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\NumberVerse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\NumberVerse.AssemblyInfoInputs.cache
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\NumberVerse.AssemblyInfo.cs
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\NumberVerse.csproj.CoreCompileInputs.cache
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\NumberVerse.dll
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\refint\NumberVerse.dll
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\NumberVerse.pdb
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\NumberVerse.genruntimeconfig.cache
+C:\Users\kreyes\Desktop\MARIA REYES\AppNumberVerse\NumberVerse\obj\Debug\net10.0\ref\NumberVerse.dll
